@@ -11,10 +11,7 @@ residue choices, extending OEIS A399152 (n<=64) and Bendkule's Dec 2026
 table (n<=205). Spot values u(441)=173 (matches OEIS comment),
 u(675)=188 (smallest ratio u/M in range), u(801)=436.
 
-Package (code, data, logs, verification): local package publish-7/
-(GitHub repository creation was rate-limited on 24 Dec 2026; repo
-davidbp87-droid/erdos-7-odd-covering-u-table to be created and this
-line updated before sending.)
+Package (code, data, logs, verification): https://github.com/davidbp87-droid/erdos-7-odd-covering-u-table
 
 Method: elementary formulas for prime powers and pq; proved formula
 u(pqr)=phi(M)-p-q-r+2; Fang's formula (aiXiv:2611.03542, unrefereed)

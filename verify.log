@@ -1,0 +1,4 @@
+brute-force DFS matches OEIS A399152 for M<=75
+rows 195 Counter({'pq formula': 80, 'prime-power formula': 62, 'MILP exact': 28, 'pqr formula': 21, 'Fang formula': 4})
+min u/M in range: (0.2785185185185185, 675, 188)
+OK: witnesses, formulas, completeness; negative control rejected

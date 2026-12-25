@@ -36,13 +36,21 @@ Counts: 80 values M = pq, 62 prime powers, 21 values M = pqr,
 - **M = pq, distinct primes:** u = φ(M) − 1 (OEIS formula; witness
   r_d = 0 for d < M covers every non-unit, r_M covers one unit).
 - **M = pqr, distinct primes p<q<r:** u = φ(M) − p − q − r + 2.
-  Proof: prime classes cover no units, so only the classes mod pq, pr,
-  qr, M can cover units; they cover at most r−1, q−1, p−1 and 1 units
-  respectively, so at least φ(M) − (p+q+r) + 2 residues (all units)
-  stay uncovered. For the construction take r_p = r_q = r_r = 0
-  (covering all non-units), r_{pq} ≡ (1,1), r_{pr} ≡ (2 mod p, 1 mod r),
+  Proof: translating all chosen classes by a common amount does not
+  change the number of uncovered residues. Given arbitrary prime
+  classes r_p mod p, r_q mod q, r_r mod r, choose a translation t by
+  CRT with t ≡ −r_p (mod p), t ≡ −r_q (mod q), t ≡ −r_r (mod r);
+  after this translation the three prime classes are all 0, i.e.
+  0 mod p, 0 mod q and 0 mod r. Hence (after translation, which is
+  harmless) the prime classes cover exactly the non-units and no
+  units, so only the classes mod pq, pr, qr, M can cover units; they
+  cover at most r−1, q−1, p−1 and 1 units respectively, so at least
+  φ(M) − (p+q+r) + 2 residues (all units) stay uncovered. For the
+  construction take r_p = r_q = r_r = 0 (covering all non-units),
+  r_{pq} ≡ (1,1), r_{pr} ≡ (2 mod p, 1 mod r),
   r_{qr} ≡ (2 mod q, 2 mod r) via CRT: the three unit sets are pairwise
-  disjoint (they are separated by the residue mod p, resp. mod q), of
+  disjoint (separated by the residue mod p, mod q and mod r
+  respectively; p, q, r are odd, so 1 ≠ 2 modulo each), of
   sizes r−1, q−1, p−1, and r_M covers one further unit. ∎
   (Checks: u(105) = 35, u(165) = 63, u(195) = 77, as in OEIS.)
 - **M = 3^a·q·r (a ≥ 2, distinct primes q,r ≥ 5; M = 495, 585, 693, 765):**

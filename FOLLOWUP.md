@@ -21,3 +21,17 @@ Consent to publish: yes.
 AI disclosure: prepared with Muse Spark 1.3 at David Balsa's direction;
 David authorised the work and this correction but did not personally check
 the mathematics. No peer review.
+
+## Follow-up / correction (27 December 2026, verdict sbyabr)
+
+Novelty withdrawn: teorth/erdosproblems issue #797 (24 Dec 2026) had
+already listed u(M) for every odd M <= 9007, including 413..801.
+Verdict stays VERIFIED (sbyabr); all 195 values agree with issue
+#797, re-checked adversarially with check_issue797.py (reconstruction
+from its bound T(M) + 398 exceptions, 0 mismatches). README corrected
+accordingly; no values change. Finite partial, #7 open, no prize.
+
+Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes.
+AI disclosure: Muse (Meta) Spark 1.3 at David Balsa's direction; he
+authorised this correction but did not personally check the
+mathematics. No peer review.

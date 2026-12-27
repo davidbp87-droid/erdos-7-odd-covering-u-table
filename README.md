@@ -12,13 +12,31 @@ is open; a $25 prize is listed for a verifiable resolution (a
 counterexample would be such a system). This package is a **finite
 partial result** and claims no prize: every u(M) below is positive.
 
+
+## Correction (27 Dec 2026, reviewer verdict sbyabr)
+
+**Novelty withdrawn.** This range is not new: teorth/erdosproblems
+issue #797 (24 Dec 2026) had already listed u(M) for every odd
+M ≤ 9007. The Erdős Problem a Day reviewer corrected their earlier
+review on this point; the verdict stays **VERIFIED** (sbyabr) and all
+195 values here agree with issue #797. We re-checked that agreement
+adversarially on 27 Dec 2026: `check_issue797.py` reconstructs the
+issue's values from its search-free bound T(M) plus its 398 listed
+exceptions and matches every row of `u_values.csv` (see
+`check_issue797.log`). This package is therefore an independent
+recomputation with witnesses, not an extension of the known table.
+The conditional Fang rows (495, 585, 693, 765) also agree with the
+issue's exception list, but that list rests on unreviewed exhaustive
+branch and bound there, so the conditionality stated below is kept.
+
 ## Result (exact, 24 Dec 2026)
 
 `u_values.csv` gives u(M) for all 195 odd M with 413 ≤ M ≤ 801
 (n = 206,…,400 in A399152), with a witnessing choice of residues for
-each M in `witnesses.jsonl`. This extends the OEIS page values
-(n ≤ 64, M ≤ 129) and the December 2026 MILP table of Bendkule
-(aiXiv:2612.03873, n = 65,…,205, M ≤ 411). Spot values:
+each M in `witnesses.jsonl`. Originally presented as extending the
+OEIS page values (n ≤ 64, M ≤ 129) and Bendkule's December 2026 table
+(aiXiv:2612.03873, n = 65,…,205, M ≤ 411); see the correction above:
+issue #797 had already listed this range. Spot values:
 u(441) = 173 (agreeing with the value in the OEIS comments),
 u(495) = 138, u(525) = 155, u(567) = 206, u(675) = 188,
 u(735) = 231, u(801) = 436. The smallest ratio u(M)/M in the range is
@@ -90,7 +108,10 @@ in comments), Zenodo/arXiv/aiXiv for December 2026 tables: Bendkule
 n = 65,…,205; Fang (aiXiv:2611.03542) gave the 3^a·q·r formula. An
 August 2026 social-media post claimed 246 terms computed but no data
 or OEIS entry was found; our range n = 206,…,400 exceeds that claim
-in any case. Search result, not a proof of priority.
+in any case. Search result, not a proof of priority. **Superseded 27 Dec 2026:**
+the search missed teorth/erdosproblems issue #797 (24 Dec 2026),
+which listed every odd M ≤ 9007; novelty is withdrawn (see above).
+Check that repository's issues before extending any u(M) table.
 
 ## Caveats
 
@@ -103,6 +124,7 @@ in any case. Search result, not a proof of priority.
 ```
 python3 solve7.py 413 801   # needs scipy; checkpoints into u_values.csv
 python3 verify7.py          # stdlib only
+python3 check_issue797.py   # cross-check vs issue #797, stdlib only
 ```
 
 ## Disclosure
